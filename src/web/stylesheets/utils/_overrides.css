@@ -13,6 +13,7 @@
     font-family: 'Material Icons';
     font-style: normal;
     font-weight: 400;
+    font-display: swap;
     src: url("../static/fonts/MaterialIcons-Regular.ttf") format('truetype');
 }
 
@@ -246,6 +247,13 @@ optgroup {
 .colorpicker-color,
 .colorpicker-color div {
     height: 100px;
+}
+
+
+/* Bootstrap form inside CodeMirror editor */
+
+.cm-panel > .bmd-form-group {
+    padding-top: 0;
 }
 
 
